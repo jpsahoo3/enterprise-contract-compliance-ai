@@ -1,0 +1,64 @@
+# =========================
+# Core LangChain Stack
+# =========================
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+langgraph==0.2.14
+
+# =========================
+# Vector Store + Embeddings
+# =========================
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+chromadb==0.5.5
+langchain-huggingface==0.0.3
+
+# =========================
+# Document Processing
+# =========================
+pypdf==4.3.1
+python-docx==1.1.2
+unstructured==0.15.7
+
+# =========================
+# API Layer
+# =========================
+fastapi==0.112.2
+uvicorn==0.30.6
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-dotenv==1.0.1
+
+# =========================
+# Data + Utilities
+# =========================
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+rapidfuzz==3.9.6
+tqdm==4.66.5
+loguru==0.7.2
+
+# =========================
+# Token + LLM Helpers
+# =========================
+tiktoken==0.7.0
+ollama==0.3.2
+
+# =========================
+# Evaluation
+# =========================
+ragas==0.1.14
+datasets==2.20.0
+
+# =========================
+# Testing
+# =========================
+pytest==8.3.2
+
+# =========================
+# UI Layer
+# =========================
+streamlit==1.37.1
+requests==2.32.3

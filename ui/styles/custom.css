@@ -1,0 +1,140 @@
+/* =========================================
+   GLOBAL BACKGROUND + TEXT
+========================================= */
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+    background-color: #f3f4f6;
+    color: #111827;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================================
+   MAIN CONTENT AREA
+========================================= */
+
+.main .block-container {
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+h1, h2, h3 {
+    color: #111827 !important;
+}
+
+/* =========================================
+   TEXT INPUT
+========================================= */
+
+.stTextInput input {
+    background-color: white !important;
+    color: #111827 !important;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.stButton > button {
+
+    width: 100%;
+
+    background-color: #2563eb !important;
+
+    color: white !important;
+
+    border: none !important;
+
+    border-radius: 10px;
+
+    height: 3rem;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: 0.2s ease-in-out;
+}
+
+/* Hover */
+
+.stButton > button:hover {
+
+    background-color: #1d4ed8 !important;
+
+    color: white !important;
+}
+
+/* Click */
+
+.stButton > button:active {
+
+    background-color: #1e40af !important;
+
+    color: white !important;
+}
+
+/* Focus */
+
+.stButton > button:focus {
+
+    color: white !important;
+
+    outline: none !important;
+
+    box-shadow: none !important;
+}
+
+/* =========================================
+   SUCCESS ALERT
+========================================= */
+
+[data-testid="stAlert"] {
+
+    border-radius: 10px;
+}
+
+/* =========================================
+   MARKDOWN TEXT
+========================================= */
+
+[data-testid="stMarkdownContainer"] {
+
+    color: #111827 !important;
+}
+
+/* =========================================
+   TABS
+========================================= */
+
+.stTabs [role="tab"] {
+
+    color: #374151 !important;
+
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+
+    color: #2563eb !important;
+}
